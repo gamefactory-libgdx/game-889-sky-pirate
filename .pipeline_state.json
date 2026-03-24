@@ -1,0 +1,35 @@
+{
+  "title": "Sky Pirate",
+  "orientation": "landscape",
+  "collectible": "doubloons",
+  "shopType": "ship_skins",
+  "shopHint": "6 airship skins (Galleon, Clipper, Ironclad, Steam Blimp, Corsair, Dreadnought). Earn doubloons in the skies.",
+  "genre": "endless-runner",
+  "mechanic": "tap",
+  "description": "Steer a flying pirate ship through storm clouds and cannon fire. Hold to ascend, release to descend. Three sky zones: Trade Winds, Tempest Belt, Sky Fortress. Enemy cannons fire from above and below. Collect doubloons to repair and upgrade the ship.",
+  "screens": [
+    "MainMenuScreen",
+    "ShipyardScreen",
+    "GameScreen",
+    "ZoneBannerScreen",
+    "BattleScreen",
+    "GameOverScreen",
+    "TreasureScreen",
+    "LeaderboardScreen",
+    "SettingsScreen"
+  ],
+  "slug": "sky-pirate",
+  "archetype": "jetpack-joyride",
+  "buttonStyle": "rounded",
+  "font1": "Ferrum.otf",
+  "font2": "GaliverSans.ttf",
+  "colors": {
+    "primary": "#8D6E63",
+    "accent": "#FFD54F",
+    "bg": "#263238",
+    "text": "#FFFFFF"
+  },
+  "gameId": "game-889-sky-pirate",
+  "gamePath": "/home/kaliuzhnyi/asocity/projects/game-889-sky-pirate",
+  "packageName": "com.asocity.skypirate000889"
+}

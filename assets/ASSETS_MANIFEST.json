@@ -1,0 +1,69 @@
+{
+  "archetype": "jetpack-joyride",
+  "selection": {
+    "sprites/character": {
+      "pack": "free-gangster-pixel-character-sprite-sheets-pack",
+      "source": "craftpix",
+      "path": "characters/city/free-gangster-pixel-character-sprite-sheets-pack",
+      "type": "character",
+      "theme": [
+        "urban"
+      ],
+      "png_count": 30
+    },
+    "sprites/tileset": {
+      "pack": "free-cyberpunk-overlay-effects-for-platformer-game",
+      "source": "craftpix",
+      "path": "tilesets/side/sci-fi/free-cyberpunk-overlay-effects-for-platformer-game",
+      "type": "tileset",
+      "theme": [
+        "sci-fi",
+        "platformer"
+      ],
+      "png_count": 30
+    },
+    "sprites/ui": {
+      "pack": "medals",
+      "source": "kenney",
+      "path": "ui/generic/medals",
+      "type": "ui",
+      "theme": [
+        "generic"
+      ],
+      "png_count": 27
+    },
+    "backgrounds/menu": {
+      "pack": "free-pixel-art-street-2d-backgrounds",
+      "source": "craftpix",
+      "path": "tilesets/side/city/free-pixel-art-street-2d-backgrounds",
+      "type": "background",
+      "theme": [
+        "nature",
+        "urban"
+      ],
+      "png_count": 60
+    },
+    "backgrounds/game": {
+      "pack": "free-city-backgrounds-pixel-art",
+      "source": "craftpix",
+      "path": "tilesets/side/city/free-city-backgrounds-pixel-art",
+      "type": "background",
+      "theme": [
+        "city",
+        "urban"
+      ],
+      "png_count": 8
+    }
+  },
+  "buttons": {
+    "color": "Grey",
+    "files": [
+      "button_rectangle_depth_gradient.png",
+      "button_rectangle_depth_flat.png",
+      "button_round_depth_gradient.png",
+      "button_round_depth_flat.png",
+      "star.png",
+      "star_outline.png"
+    ]
+  }
+}

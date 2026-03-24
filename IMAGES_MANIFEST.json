@@ -1,0 +1,16 @@
+{
+  "generated": [
+    "icon_512.png",
+    "ui/main_menu_screen.png",
+    "ui/shipyard_screen.png",
+    "ui/game_screen.png",
+    "ui/zone_banner_screen.png",
+    "ui/battle_screen.png",
+    "ui/game_over_screen.png",
+    "ui/treasure_screen.png",
+    "ui/leaderboard_screen.png",
+    "ui/settings_screen.png"
+  ],
+  "failed": [],
+  "total_tokens": 22472
+}
